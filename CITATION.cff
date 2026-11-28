@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or adapt this example app, please cite it using these metadata."
+type: software
+title: "organ-recital takes CLI built with Pixeltable"
+abstract: "A keyframe extractor CLI for organ-recital takes: Pixeltable iterator views pull encoder keyframes and per-second frames, detect scene cuts and keep a deterministic frame sample current as takes change."
+authors:
+  - given-names: "Pierre"
+    family-names: "Brunelle"
+repository-code: "https://github.com/pierrebrunelle/pixeltable-recital-keyframes"
+url: "https://pierrebrunelle.github.io/awesome-pixeltable-apps/"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-11-28
+keywords:
+  - "pixeltable"
+  - "pixeltable-example"
+  - "python"
+  - "cli"
+  - "video"
+  - "organ"
+  - "cli-tool"
+  - "multimodal"
+  - "ai"
+  - "data-infrastructure"
